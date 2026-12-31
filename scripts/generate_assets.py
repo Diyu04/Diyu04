@@ -196,13 +196,22 @@ make_project_card(
     "#6366f1",
 )
 make_project_card(
+    "try-this-repo",
+    "Try This Repo (5 Visual Guides)",
+    "LIVE",
+    "Hands-on tutorials & real benchmarks across 355K+ ★ repos",
+    "MarkItDown, DuckDB 2.0, Hono v5, Polars & Zero-Copy Arrow",
+    ["DuckDB 2.0", "Polars", "Hono v5", "Pydantic v2"],
+    "#ec4899",
+)
+make_project_card(
     "oss-prs",
     "Open-Source Contributions",
     "3 LIVE PRs",
     "Bug fixes & regression tests in high-star OSS repos:",
     "strawberry (#4948), vite-plugin-react (#1684), codegen",
     ["Python", "TypeScript", "React/Vite", "GraphQL"],
-    "#ec4899",
+    "#8b5cf6",
     is_live=False,
 )
 make_project_card(
