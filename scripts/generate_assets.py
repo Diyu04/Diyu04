@@ -159,7 +159,16 @@ make_stack_card("qa", "Quality, Testing & CI", ["Playwright", "Vitest", "Pytest"
 make_stack_card("databases", "Databases & Storage", ["MongoDB", "PostgreSQL", "SQLite", "Parquet", "GeoJSON", "Appwrite"], "#ec4899")
 make_stack_card("fundamentals", "CS Fundamentals", ["524+ LeetCode DSA", "OOPS", "DBMS", "System Debugging", "GitHub Pages"], "#8b5cf6")
 
-# Featured Project cards (2x3)
+# Featured Project cards (2x4)
+make_project_card(
+    "dhann",
+    "Dhann (धन्न) — Indian Finance PWA",
+    "LIVE",
+    "Offline-first 8-Step Dhann Yatra & 10 Indian wealth tools",
+    "FY25-26 Tax ₹12L rebate, SIP/XIRR, Home Loan & EN/हिन्दी",
+    ["React 19", "TypeScript", "115KB PWA", "20/20 Tests"],
+    "#d9a438",
+)
 make_project_card(
     "india-macro-upi",
     "India Macro & UPI Pulse",
