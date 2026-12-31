@@ -145,6 +145,7 @@ def make_edu_card(slug, title, org, meta, accent):
 
 
 # Top CTA buttons
+make_button("portfolio", "Live Portfolio", "#6366f1", 142)
 make_button("linkedin", "LinkedIn", "#0ea5e9", 122)
 make_button("leetcode", "LeetCode 524+", "#f59e0b", 150)
 make_button("email", "Email Me", "#10b981", 120)
