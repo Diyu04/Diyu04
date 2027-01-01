@@ -170,6 +170,24 @@ make_project_card(
     "#d9a438",
 )
 make_project_card(
+    "finlens-ai",
+    "FinLens AI (UPI & SQL Studio)",
+    "LIVE",
+    "Client-side bank/UPI CSV analyzer & Cashflow Sankey",
+    "In-browser read-only SQL Studio + 5-yr SIP leak radar",
+    ["In-Browser SQL", "Apache ECharts", "OWASP", "12/12 Tests"],
+    "#10b981",
+)
+make_project_card(
+    "kvizzing",
+    "KVizzing Arena (Multiplayer Quiz)",
+    "LIVE",
+    "5x5 Buzzer Grid, Pounce & Bounce & 4-Clue Connect studio",
+    "Hono + Zod + Cloudflare D1 API + 520-episode archive",
+    ["Hono", "Cloudflare D1", "SQLite", "Full-Stack"],
+    "#f43f5e",
+)
+make_project_card(
     "india-macro-upi",
     "India Macro & UPI Pulse",
     "LIVE",
